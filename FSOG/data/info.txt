@@ -1,0 +1,3 @@
+The dataset used for this project is from the CO3D dataset. 
+
+The categories used are bench, bicycle, car, chair, couch, hydrant, parkingmeter, and stopsign. 
